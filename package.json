@@ -1,0 +1,45 @@
+{
+  "name": "pageindex-ts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "eval": "npx tsx src/eval/runner.ts",
+    "eval:quick": "npx tsx src/eval/runner.ts --quick",
+    "eval:indexing": "npx tsx src/eval/runner.ts --suite indexing",
+    "eval:financebench": "npx tsx src/eval/runner.ts --suite financebench"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^3.0.58",
+    "@ai-sdk/google": "^3.0.43",
+    "@ai-sdk/openai": "^3.0.41",
+    "@vercel/blob": "^0.27.0",
+    "ai": "^6.0.116",
+    "gpt-tokenizer": "^2.8.0",
+    "js-yaml": "^4.1.0",
+    "lucide-react": "^0.577.0",
+    "mongoose": "^8.9.0",
+    "next": "^15.1.0",
+    "pdf-parse": "^1.1.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.0.0",
+    "@types/pdf-parse": "^1.1.4",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "dotenv": "^17.3.1",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.1.7",
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.0"
+  }
+}

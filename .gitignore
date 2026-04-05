@@ -1,0 +1,9 @@
+.vercel
+.next
+node_modules
+eval-results/
+eval-cache/
+src/eval/data/*.jsonl
+.env.local
+.env.vercel
+*.tsbuildinfo
